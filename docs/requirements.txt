@@ -1,0 +1,3 @@
+sphinx>=8,<10
+furo
+myst-parser
